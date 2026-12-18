@@ -15,11 +15,25 @@ I build production web systems and mobile APIs. For the last 4+ years I've been 
 | [esefschool-using-laravel](https://github.com/Hashimshahid6/esefschool-using-laravel) | School management system in Laravel and MySQL |
 
 ## 🏗️ Things I've built
+
+### Commercial and product work
 | Project | What it is |
 |---|---|
 | [Eagle Watch](https://www.eaglewatch.tv) | Subscription OTT video platform: Laravel API, React admin, Stripe/PayPal/SSLCommerz payments, phone OTP and OAuth login, AWS deployment via GitHub Actions |
 | [AdWise International](https://adwiseint.com) | Business website with a custom CRM: React dashboard, Laravel API, role-based access |
-| [ESEF Portal](https://esef.gkp.pk) | Government education portal, monitoring system, e-office, inventory with barcode/QR, GIS school map and a WhatsApp Business chatbot |
+| PisoAhora | Spanish-language property marketplace: Next.js/TypeScript frontend, NestJS API, PostgreSQL, with search, filters, sorting and pagination |
+| WriteSpace | Offline-first, multilingual writing studio in Flutter: projects and chapters, autosave, version history, voice capture, writing goals |
+
+### Government platform: ESEF, Government of KPK (sole developer)
+| System | What it does |
+|---|---|
+| [Portal](https://esef.gkp.pk) | Public portal with live statistics and an admin CMS |
+| GCS | School grading and monitoring: 3-visit cycle, scoring engine, 4 performance tiers, REST APIs for the field mobile apps |
+| E-Office | Digital file transfer replacing paper: routing, diary and dispatch, audit trail, role-based access |
+| Inventory | Asset tracking with barcode/QR, auto-generated documents, transfers and disposal |
+| PMIS | Teacher recruitment portal: 6-step form, weighted ranking engine, 4,000+ applications |
+| GIS | OpenLayers school map: geotagging, filters, area measurement |
+| WhatsApp chatbot | Business API bot for FAQs and complaint registration |
 
 *Government and client source code is private. The public repos here are new, independent work.*
 
@@ -30,6 +44,10 @@ I build production web systems and mobile APIs. For the last 4+ years I've been 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
