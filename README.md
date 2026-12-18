@@ -16,20 +16,29 @@ I build production web systems and mobile APIs. For the last 4+ years I've been 
 
 ## 🏗️ Things I've built
 
-### Commercial and product work
+### Products and commercial work
 | Project | What it is |
 |---|---|
 | [Eagle Watch](https://www.eaglewatch.tv) | Subscription OTT video platform: Laravel API, React admin, Stripe/PayPal/SSLCommerz payments, phone OTP and OAuth login, AWS deployment via GitHub Actions |
 | [AdWise International](https://adwiseint.com) | Business website with a custom CRM: React dashboard, Laravel API, role-based access |
-| PisoAhora | Spanish-language property marketplace: Next.js/TypeScript frontend, NestJS API, PostgreSQL, with search, filters, sorting and pagination |
-| WriteSpace | Offline-first, multilingual writing studio in Flutter: projects and chapters, autosave, version history, voice capture, writing goals |
+| PisoAhora | Spanish-language property marketplace: Next.js/TypeScript, NestJS API, PostgreSQL, search, filters and pagination |
+| DukaanPOS | Phone-first PWA for shops (PHP 8, MySQL): barcode/camera selling, invoices (80mm print or WhatsApp), stock, customer credit ledger, suppliers, expenses, profit reports, owner/cashier roles, many shops per install |
+| PromptToInvoice | AI invoice generator for US/EU freelancers: React + Vite, Tailwind, Clerk auth, Google Gemini, USD/EUR, dashboard |
+| Pharmacy accounting system | Laravel: batch-wise stock, sales and purchase invoices, returns, double-entry journal and chart of accounts |
+| Farm management system | Laravel: farms, fields, seasons, crop plans, seed/fertiliser/pesticide records, harvests, processing, sales and expenditure |
+| Fish n Food platform | React storefront with corporate-account login, plus an admin panel for warehouses, storage locations and inventory |
+| WriteSpace | Offline-first, multilingual writing studio in Flutter: autosave, version history, voice capture, writing goals |
+| Websites | Marketing sites for an NGO, a cleaning-products brand and an IT company (HTML/CSS/JS and React) |
 
 ### Government platform: ESEF, Government of KPK (sole developer)
 | System | What it does |
 |---|---|
 | [Portal](https://esef.gkp.pk) | Public portal with live statistics and an admin CMS |
 | GCS | School grading and monitoring: 3-visit cycle, scoring engine, 4 performance tiers, REST APIs for the field mobile apps |
-| E-Office | Digital file transfer replacing paper: routing, diary and dispatch, audit trail, role-based access |
+| Self Attendance System | Flutter app for teachers: selfie and GPS attendance, offline storage with automatic background sync |
+| FCS monitoring app | Flutter field-monitoring app with an admin portal and Firebase |
+| E-Office | Digital file transfer replacing paper, plus a Diary & Dispatch register (Laravel 12, roles and permissions, notifications, activity log, Docker) |
+| Assets management | Laravel 11: asset lifecycle, auto-generated asset tags, barcodes, depreciation, maintenance, transfers |
 | Inventory | Asset tracking with barcode/QR, auto-generated documents, transfers and disposal |
 | PMIS | Teacher recruitment portal: 6-step form, weighted ranking engine, 4,000+ applications |
 | GIS | OpenLayers school map: geotagging, filters, area measurement |
