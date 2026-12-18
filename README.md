@@ -15,6 +15,7 @@ I build production web systems and mobile APIs. For the last 4+ years I've been 
 | [esefschool-using-laravel](https://github.com/Hashimshahid6/esefschool-using-laravel) | School management system in Laravel and MySQL |
 
 ## 🏗️ Things I've built
+Full descriptions of each project are in **[project-showcase](https://github.com/Hashimshahid6/project-showcase)** (descriptions only, no source code).
 
 ### Products and commercial work
 | Project | What it is |
